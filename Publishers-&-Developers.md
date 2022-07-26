@@ -95,32 +95,32 @@
 * Zynga - 2007
 
 
-Added in Update 8:
-Fireaxis - 1996
-DMA Design - 1987
-Ninja Theory - 2000
-Argonaut Games - 1982
-Team Ninja - 1995
-Irrational Games - 2007
-Ghost Story - 2017
-Jagex - 1999
-Telltale - 2004
-Arrowhead Game Studios - 2008
-Blue Fang Games - 1998
-Coffee Stain Studios - 2010
-Colossal Order - 2009
-Curve Games - 2005
-Facepunch - 2004
-Firefly Studios - 1999
-Frictional Games - 2007
-Frontier Developments - 1994
-HAL Laboratory - 1980
-Hello Games - 2008
-Introversion Software - 2001
-Polyphony Digital - 1994
-Psyonix - 2000
-Rovio - 2003
-thatgamecompany - 2006
-The Behemoth - 2003
-Toys for Bob - 1989
-FromSoftware - 1986
+**Added in Update 8:**
+* Fireaxis - 1996
+* DMA Design - 1987
+* Ninja Theory - 2000
+* Argonaut Games - 1982
+* Team Ninja - 1995
+* Irrational Games - 2007
+* Ghost Story - 2017
+* Jagex - 1999
+* Telltale - 2004
+* Arrowhead Game Studios - 2008
+* Blue Fang Games - 1998
+* Coffee Stain Studios - 2010
+* Colossal Order - 2009
+* Curve Games - 2005
+* Facepunch - 2004
+* Firefly Studios - 1999
+* Frictional Games - 2007
+* Frontier Developments - 1994
+* HAL Laboratory - 1980
+* Hello Games - 2008
+* Introversion Software - 2001
+* Polyphony Digital - 1994
+* Psyonix - 2000
+* Rovio - 2003
+* thatgamecompany - 2006
+* The Behemoth - 2003
+* Toys for Bob - 1989
+* FromSoftware - 1986
