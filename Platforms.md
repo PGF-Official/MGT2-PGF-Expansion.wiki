@@ -113,3 +113,5 @@ Here are the platforms broken down by who the manufacturer is.
 * N-Gage - OCT 2003 - NOV 2005
 * Symbian 8 - JAN 2004 - JAN 2005
 * Symbian 9.1 - JAN 2005 - JAN 2010
+
+And more..
