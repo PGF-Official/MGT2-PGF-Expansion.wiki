@@ -96,31 +96,62 @@
 
 
 **Added in Update 8:**
-* Fireaxis - 1996
-* DMA Design - 1987
-* Ninja Theory - 2000
+* 4A Games - 2006
+* Apogee Software - 2008
 * Argonaut Games - 1982
-* Team Ninja - 1995
-* Irrational Games - 2007
-* Ghost Story - 2017
-* Jagex - 1999
-* Telltale - 2004
 * Arrowhead Game Studios - 2008
+* BioWare - 141
 * Blue Fang Games - 1998
+* Brøderbund - 1980
 * Coffee Stain Studios - 2010
 * Colossal Order - 2009
+* Core Design - 1988
 * Curve Games - 2005
+* DMA Design - 1987
+* Deep Silver - 2002
+* Eggcode - 2010
+* Elite Systems - 1984
+* Epyx - 1976
 * Facepunch - 2004
+* Fireaxis - 1996
 * Firefly Studios - 1999
 * Frictional Games - 2007
+* FromSoftware - 1986
 * Frontier Developments - 1994
+* Gameforge - 2008
+* Ghost Story - 2017
+* GungHo Online - 1998
 * HAL Laboratory - 1980
 * Hello Games - 2008
+* Hudson Soft - 1976
+* Interplay - 1983
 * Introversion Software - 2001
+* Irrational Games - 2007
+* Jagex - 1999
+* Kalypso Media - 2006
+* Marvelous Inc. - 1997
+* Midway - 1976
+* Monolith - 1994
+* Ninja Theory - 2000
+* Piranha Bytes - 1997
+* PlayWay - 2011
 * Polyphony Digital - 1994
 * Psyonix - 2000
+* Rainbow Arts - 1984
 * Rovio - 2003
-* thatgamecompany - 2006
+* SCS Software - 1997
+* SNK Corp. - 1978
+* Sensible Software - 1986
+* Steam - 2003
+* Sunsoft - 1978
+* System 3 - 1984
+* THQ - 1989
+* Team Ninja - 1995
+* Technosoft - 1980
+* Telltale - 2004
 * The Behemoth - 2003
 * Toys for Bob - 1989
-* FromSoftware - 1986
+* Ubisoft Blue Byte - 1988
+* Virgin Interactive - 1983
+* Warner Bros. Games - 2004
+* thatgamecompany - 2006
